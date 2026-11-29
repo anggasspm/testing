@@ -492,7 +492,6 @@ fieldset { border: 0; margin: var(--s2) 0; padding: 0; }
   .map-button, .map-hint { bottom: 40px; }
   .map-button { right: 16px; }
   .map-hint { left: 432px; }
-  .banner { padding-top: var(--s3); }
   .leaflet-control-attribution { margin-bottom: 0 !important; }
 }
 
